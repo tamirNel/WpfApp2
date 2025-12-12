@@ -1,0 +1,14 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Снегопад" Height="600" Width="800">
+
+    <Grid>
+        <!-- Фон -->
+        <Rectangle Fill="#FF0A1A3A"/>
+
+        <Canvas x:Name="SnowCanvas" Background="Transparent">
+            <!-- Здесь будут создаваться снежинки -->
+        </Canvas>
+    </Grid>
+</Window>
